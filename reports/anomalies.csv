@@ -1,0 +1,14 @@
+file,column,issue,count,severity
+01_fund_master,amfi_code,"extreme outliers (review, may be genuine)",15,info
+02_nav_history,amfi_code,"extreme outliers (review, may be genuine)",17250,info
+02_nav_history,nav,"extreme outliers (review, may be genuine)",1477,info
+04_monthly_sip_inflows,new_sip_accounts_lakh,"extreme outliers (review, may be genuine)",1,info
+04_monthly_sip_inflows,yoy_growth_pct,null values,12,high
+05_category_inflows,net_inflow_crore,"extreme outliers (review, may be genuine)",12,info
+07_scheme_performance,amfi_code,"extreme outliers (review, may be genuine)",15,info
+07_scheme_performance,beta,"extreme outliers (review, may be genuine)",6,info
+07_scheme_performance,sharpe_ratio,"extreme outliers (review, may be genuine)",5,info
+07_scheme_performance,sortino_ratio,"extreme outliers (review, may be genuine)",4,info
+08_investor_transactions,amfi_code,"extreme outliers (review, may be genuine)",12324,info
+09_portfolio_holdings,amfi_code,"extreme outliers (review, may be genuine)",122,info
+09_portfolio_holdings,weight_pct,"extreme outliers (review, may be genuine)",1,info

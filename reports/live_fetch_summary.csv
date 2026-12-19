@@ -1,0 +1,7 @@
+code,expected,api_name,rows,first,latest_date,latest_nav,null_nav,status
+125497,HDFC Top 100 Direct,SBI SMALL CAP FUND - Direct Plan - Growth,3230,2013-11-18,2026-12-18,214.3935,0,OK
+119551,SBI Bluechip,Aditya Birla Sun Life Banking & PSU Debt Fund - Direct Plan - IDCW-Re-investment,3373,2013-01-02,2026-12-18,107.56,0,OK
+120503,ICICI Bluechip,Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option,3445,2013-01-02,2026-12-18,120.0649,0,OK
+118632,Nippon Large Cap,Nippon India Large Cap Fund - Direct Plan - Growth Option,3436,2013-01-02,2026-12-18,108.0458,0,OK
+119092,Axis Bluechip,HDFC Money Market Fund - Direct Plan - Growth Option,3702,2012-12-31,2026-12-18,6402.4197,0,OK
+120841,Kotak Bluechip,Quant Mid Cap Fund - Direct Plan - Growth Option,3439,2013-01-07,2026-12-18,243.6177,0,OK
